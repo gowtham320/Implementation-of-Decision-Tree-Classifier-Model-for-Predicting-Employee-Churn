@@ -64,7 +64,9 @@ plt.show()
 ```
 
 ## Output:
-![decision tree classifier model](sam.png)
+<img width="690" height="572" alt="Screenshot 2026-12-07 095819" src="https://github.com/user-attachments/assets/204f8086-c796-4dcc-8b29-2fe3d51a743d" />
+
+<img width="1651" height="847" alt="Screenshot 2026-12-07 095834" src="https://github.com/user-attachments/assets/c36b6b2c-5da7-4113-ae95-a011900b32bb" />
 
 
 ## Result:
